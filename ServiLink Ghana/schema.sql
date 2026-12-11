@@ -1,0 +1,5 @@
+-- ServiLink Ghana database schema is created automatically by server.js.
+-- This file is a readable schema reference. The server.js migration is authoritative.
+-- Tables: admins, service_categories, services, professionals, requests,
+-- request_history, notifications, reviews.
+-- SQLite database file (sql.js WebAssembly engine): data/servilink.sqlite
